@@ -1,0 +1,490 @@
+/* Reset básico e estilos globais */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+}
+
+/* Estilos do banner */
+.banner-container {
+  width: 100%;
+  position: relative;
+  height: 150px; /* Altura fixa menor */
+  overflow: hidden;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #f0f0f0; /* Cor de fundo se a imagem não carregar */
+}
+
+.banner-imagem {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 30%; /* Ajusta o enquadramento da imagem */
+}
+
+.logo-e-botoes {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  z-index: 10;
+  gap: 0px;
+  width: 100%;
+  text-align: center;
+}
+
+.logo-sobreposta {
+  width: 140px; /* Tamanho fixo para o logo */
+  filter: drop-shadow(0 0 5px rgba(0,0,0,0.7));
+}
+
+/* BOTÕES*/
+.botoes-redes-container {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  align-items: center;
+}
+
+.botao-instagram {
+  width: 22px;
+  height: 22px;
+  background-color: white;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+}
+ .botao-instagram img {
+    width: 12px;
+    height: 12px;
+}
+  
+.botao-informacoes {
+  background-color: #FF0000;
+  color: white;
+  padding: 5px 10px;
+  border-radius: 15px;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 7px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+  margin: -6px; /*espaço entre botão do insta e mais info.*/
+}
+
+/* RESPONSIVIDADE PARA TELAS MAIORES */
+@media (min-width: 768px) {
+  .banner-container {
+    height: 250px; /* Um pouco maior em desktop */
+  }
+  
+  .logo-sobreposta {
+    width: 220px;
+  }
+  
+  .botao-informacoes {
+    padding: 8px 15px;
+    font-size: 14px;
+  }
+}
+
+.botao-informacoes:hover {
+  background-color: #cc0000;
+}
+
+/* ESTILOS DO MODAL - VERSÃO MELHORADA */
+.modal {
+  display: none;
+  position: fixed;
+  z-index: 1000;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0,0,0,0.8);
+  animation: fadeIn 0.3s;
+}
+
+.modal-conteudo {
+  background-color: #fff;
+  margin: 10% auto;
+  padding: 25px;
+  border-radius: 12px;
+  width: 85%;
+  max-width: 450px;
+  position: relative;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.3);
+  animation: slideDown 0.4s;
+}
+
+.fechar-modal {
+  color: #999;
+  position: absolute;
+  right: 15px;
+  top: 10px;
+  font-size: 28px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.fechar-modal:hover {
+  color: #FF0000;
+  transform: scale(1.1);
+}
+
+/* Estilos para o conteúdo do modal */
+.modal-conteudo h3 {
+  color: #FF0000;
+  font-size: 22px;
+  margin-bottom: 15px;
+  text-align: center;
+  border-bottom: 2px solid #FF0000;
+  padding-bottom: 8px;
+}
+
+.modal-info-group {
+  margin-bottom: 15px;
+}
+
+.modal-info-titulo {
+  color: #FF0000;
+  font-weight: bold;
+  font-size: 18px;
+  margin-bottom: 5px;
+  display: flex;
+  align-items: center;
+}
+
+.modal-info-titulo::before {
+  content: "•";
+  color: #FF0000;
+  margin-right: 8px;
+  font-size: 24px;
+}
+
+.modal-info-item {
+  color: #555;
+  font-size: 16px;
+  margin-left: 20px;
+  margin-bottom: 3px;
+  padding-left: 10px;
+  border-left: 2px solid #FF0000;
+}
+
+/* Animações */
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes slideDown {
+  from {
+    transform: translateY(-30px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+/* Responsividade */
+@media (max-width: 600px) {
+  .modal-conteudo {
+    width: 90%;
+    padding: 20px 15px;
+  }
+  
+  .modal-info-titulo {
+    font-size: 16px;
+  }
+  
+  .modal-info-item {
+    font-size: 14px;
+  }
+}
+
+/* Seção de horários */
+.horario-container {
+  position: relative;
+  width: 100%;
+  margin: 0 auto;
+}
+
+.horario-funcionamento-imagem {
+  width: 100%;
+  max-height: 600px;
+  object-fit: cover;
+}
+
+.horario-conteudo {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 90%; /*margem lateral entre o quadrado de horários*/
+  color: white;
+}
+
+.titulo-sobreposto {
+  text-align: center;
+  font-size: 16px;
+  margin-bottom: 5px;
+}
+
+.horario-funcionamento {
+  width: 100%;
+  margin: 0 auto;
+  font-size: 12px;
+  background-color: rgba(0,0,0,0.4);
+  border-radius: 8px;
+  padding: 8px;
+}
+
+.horario-funcionamento table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0 4px;
+}
+
+.horario-funcionamento td {
+  padding: 6px 10px;
+  border-bottom: 1px solid rgba(255,255,255,0.2);
+}
+
+.horario-funcionamento td:first-child {
+  text-align: left;
+  width: 52%;
+  padding-right: 10px;
+  font-weight: bold;
+}
+
+.horario-funcionamento td:last-child {
+  text-align: left;
+  width: 55%;
+  padding-left: 10px;
+}
+
+/* Botão de pedido */
+.botao-pedido-container {
+  text-align: center;
+  margin: 3px auto;
+}
+
+.botao-pedido {
+  font-size: 19px;
+  display: inline-block;
+  background-color: #FF0000;
+  color: white;
+  padding: 10px 10px;
+  border-radius: 30px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 8px rgba(0,0,0,8);
+}
+
+/* Efeito do dia atual */
+.dia-atual {
+  color: #FF0000;
+  font-weight: bold;
+  text-shadow: 0 0 3px rgba(255, 0, 0, 0.5);
+}
+
+/* Botão voltar ao topo */
+.botao-topo {
+  position: fixed;
+  bottom: 30px;
+  right: 30px;
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  background-color: #FF0000;
+  color: white;
+  border: none;
+  cursor: pointer;
+  font-size: 24px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+  opacity: 0;
+  visibility: hidden;
+  transition: all 0.3s ease;
+  z-index: 999;
+}
+
+.botao-topo.visivel {
+  opacity: 1;
+  visibility: visible;
+}
+
+.botao-topo:hover {
+  background-color: #cc0000;
+  transform: translateY(-3px);
+}
+
+/* Estilos do cardápio */
+.cardapio-titulo {
+  font-size: 10px;
+  text-align: center;
+  padding: 0px; /*espaço que o texto toma na tela*/
+}
+
+.cardapio-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 20px;
+  padding: 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.item-cardapio {
+  display: flex;
+  flex-direction: column;
+  background-color: #fff;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease;
+}
+
+.item-cardapio:hover {
+  transform: translateY(-5px);
+}
+
+.item-imagem img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.item-descricao {
+  padding: 15px;
+  flex: 1;
+}
+
+.item-descricao p:first-child {
+  font-weight: bold;
+  font-size: 20px; /*tamanho da fonte do nome da pizza*/
+  margin-bottom: 10px;
+  color: #333;
+}
+
+.item-descricao p:not(:first-child) {
+  font-size: 14px;/*tamanho da fonte dos ingredientes*/
+  color: #666;
+}
+
+/* Media para responsividade */
+@media (min-width: 768px) {
+  .logo-sobreposta { 
+    width: 200px; 
+  }
+  
+  .botoes-redes-container {
+    gap: 15px;
+  }
+  
+  .botao-instagram {
+    width: 42px;
+    height: 42px;
+  }
+  
+  .botao-instagram img {
+    width: 24px;
+    height: 24px;
+  }
+  
+  .botao-informacoes {
+    font-size: 14px;
+    padding: 10px 20px;
+  }
+  
+  .titulo-sobreposto {
+    font-size: 30px;
+    margin-bottom: 10px;
+  }
+  
+  .horario-funcionamento {
+    font-size: 30px;
+    max-width: 900px;
+    background-color: transparent;
+    padding: 0;
+  }
+  
+  .horario-funcionamento td {
+    padding: 9px 200px;
+  }
+  
+  .horario-funcionamento td:first-child {
+    width: 56%;
+    padding-right: 80px;
+  }
+  
+  .cardapio-titulo {
+    font-size: 30px;
+    margin: 20px 0;
+  }
+  
+  .cardapio-container {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .item-descricao p:first-child {
+  font-weight: bold;
+  font-size: 24px; /*tamanho da fonte do nome da pizza*/
+  margin-bottom: 10px;
+  color: #333;
+}
+  .item-descricao p:not(:first-child) {
+  font-size: 20px;/*tamanho da fonte dos ingredientes*/
+  color: #666;
+  }
+}
+/*acrescenta 2 colunas de pizzas ao inves de 1 para telas medianas*/
+
+@media (min-width: 1024px) {
+  .cardapio-container {
+    grid-template-columns: repeat(3, 1fr);
+  }
+} /*acrescenta 3 colunas de pizzas ao inves de 2 para telas enormes*/
+
+@media (max-width: 767px) {
+  .botao-pedido {
+    font-size: 7px;
+    padding: 6px 6px;
+  }
+  
+  .botao-topo {
+    width: 40px;
+    height: 40px;
+    font-size: 20px;
+    bottom: 20px;
+    right: 20px;
+  }
+  
+  .cardapio-titulo {
+    font-size: 20px;
+  }
+}
+
+@media (max-width: 400px) {
+  .horario-funcionamento {
+    font-size: 11px;
+    padding: 0px;
+  }
+  
+  .horario-funcionamento td {
+    padding: 0px 76px;
+  }
+}
+

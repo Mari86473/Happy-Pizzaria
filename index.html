@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta http-equiv="CONTENT-TYPE" content="text/html; charset=UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="estilo.css">
+  <script src="script.js"></script>
+  <title>Happy Pizzaria</title>
+</head>
+<body>
+  
+<div class="banner-container">
+  <img src="imagemdotopo.png" class="banner-imagem">
+  
+ <div class="logo-e-botoes">
+    <img src="logo.png" alt="Logo Happy Pizzaria" class="logo-sobreposta">
+    
+    <div class="botoes-redes-container">
+      <a href="https://www.instagram.com/mari8._.7364/" class="botao-instagram" target="_blank">
+        <img src="insta.png" alt="Instagram">
+      </a>
+      <a href="#" class="botao-informacoes" id="btnInformacoes">Mais Informações</a>
+    </div>
+  </div>
+</div>
+<!--janela flutuante de mais informações-->
+<div id="modalInformacoes" class="modal">
+  <div class="modal-conteudo">
+ <span class="fechar-modal">&times;</span>
+    <h3>Informações</h3>
+    
+    <div class="modal-info-group">
+      <div class="modal-info-titulo">Formas de Pagamento:</div>
+      <div class="modal-info-item">Pix</div>
+      <div class="modal-info-item">Dinheiro</div>
+    </div>
+    
+    <div class="modal-info-group">
+      <div class="modal-info-titulo">Entrega:</div>
+      <div class="modal-info-item">Motoboy</div>
+      <div class="modal-info-item">Retirada na pizzaria</div>
+    </div>
+    
+    <div class="modal-info-group">
+      <div class="modal-info-titulo">Telefone:</div>
+      <div class="modal-info-item">Indisponível (site teste)</div>
+    </div>
+    
+    <div class="modal-info-group">
+     <div class="modal-info-titulo">Endereço/CEP:</div>
+      <div class="modal-info-item">Indisponível (site teste)</div>
+    </div>
+  </div>
+</div>
+
+  <!-- Container para horários -->
+  <div class="horario-container">
+    <img src="escura.jpg" class="horario-funcionamento-imagem">
+    
+    <div class="horario-conteudo">
+      <h4 class="titulo-sobreposto">Horário de funcionamento</h4>
+      
+      <table class="horario-funcionamento">
+        <tr>
+          <td>Domingo</td>
+          <td>Fechado</td>
+        </tr>
+        <tr>
+          <td>Segunda</td>
+          <td>13:00 - 22:50</td>
+        </tr>
+        <tr>
+          <td>Terça</td>
+          <td>13:00 - 22:50</td>
+        </tr>
+        <tr>
+          <td>Quarta</td>
+          <td>13:00 - 22:50</td>
+        </tr>
+        <tr>
+          <td>Quinta</td>
+          <td>13:00 - 22:50</td>
+        </tr>
+        <tr>
+          <td>Sexta</td>
+          <td>13:00 - 22:50</td>
+        </tr>
+        <tr>
+          <td>Sábado</td>
+          <td>18:00 - 22:50</td>
+        </tr>
+      </table>
+      <div class="botao-pedido-container">
+<a href="https://api.whatsapp.com/send?phone=5586981435423" class="botao-pedido">Clique e faça o seu happy pedido</a>
+      </div>
+    </div>
+  </div>
+  
+  <h3 class="cardapio-titulo">Cardápio de pizzas tamanho P, M e G.</h3>
+  <!-- Botão Voltar ao Topo -->
+<button id="btnTopo" class="botao-topo" title="Voltar ao topo">↑</button>
+
+<!-- Cardapio -->
+<div class="cardapio-container">
+  <!-- Item 1 -->
+  <div class="item-cardapio">
+    <div class="item-imagem">
+      <img src="frangoecatupiry.jpg">
+    </div>
+    <div class="item-descricao">
+      <p>Pizza de Frango com Catupiry</p>
+     <p>Ingredientes principais: molho de tomate, frango, milho, catupiry, tomate em rodelas, orégano e queijo parmesão ralado.</p>
+    </div>
+  </div>
+  <!-- Item 2 -->
+  <div class="item-cardapio">
+    <div class="item-imagem">
+      <img src="calabresa.jpg">
+    </div>
+    <div class="item-descricao">
+      <p>Pizza de Calabresa</p>
+     <p>Ingredientes principais: molho de tomate, linguiça calabresa fatiada, cebola em rodelas, mussarela, orégano e azeitonas pretas.</p>
+    </div>
+  </div>
+    <!-- Item 3 -->
+  <div class="item-cardapio">
+    <div class="item-imagem">
+      <img src="queijos.png">
+    </div>
+    <div class="item-descricao">
+      <p>Pizza 4 Queijos</p>
+      <p>Ingredientes principais: molho de tomate, mussarela, provolone, gorgonzola, parmesão ralado e orégano.</p>
+    </div>
+  </div>
+    <!-- Item 4 -->
+  <div class="item-cardapio">
+    <div class="item-imagem">
+      <img src="peperone.png">
+    </div>
+    <div class="item-descricao">
+      <p>Pizza de Pepperoni</p>
+      <p>Ingredientes principais: molho de tomate, pepperoni fatiado (salame calabresa apimentado), mussarela, cebola roxa e orégano.</p>
+    </div>
+  </div>
+    <!-- Item 5 -->
+  <div class="item-cardapio">
+    <div class="item-imagem">
+      <img src="marguerita.jpg">
+    </div>
+    <div class="item-descricao">
+      <p>Pizza de Marguerita</p>
+      <p>Ingredientes principais: molho de tomate, mussarela fresca, tomate em rodelas, manjericão fresco, azeite de oliva extra virgem e queijo parmesão ralado.</p>
+    </div>
+  </div>
+    <!-- Item 6 -->
+  <div class="item-cardapio">
+    <div class="item-imagem">
+      <img src="doce.jpg">
+    </div>
+    <div class="item-descricao">
+      <p>Pizza doce</p>
+      <p>Ingredientes principais: leite condensado, chocolate, açucar de confeiteiro, kiwi e morango.</p>
+    </div>
+  </div>
+</body>
+</html>
